@@ -29,6 +29,7 @@
   - type: AutoImplant
     implants:
     - DeathAcidifierImplant
+    - VoiceMaskImplant #funkystation
   - type: RandomMetadata
     nameSegments:
     - NamesNinjaTitle
@@ -68,6 +69,7 @@
     - Flare
     - FoodSnackNutribrick
     - DrinkWaterBottleFull
+    - NinjaPager # funky
 
 - type: chameleonOutfit
   id: NinjaChameleonOutfit

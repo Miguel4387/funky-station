@@ -2,7 +2,7 @@
   parent: BaseToggleAction
   id: ActionToggleNinjaGloves
   name: Toggle ninja gloves
-  description: Toggles all glove actions on left click. Includes your doorjack, draining power, stunning enemies and hacking certain computers.
+  description: Toggles all glove actions on left click. Includes draining power, stunning enemies and hacking certain computers. # funky - removed doorjacking ability
   components:
   - type: Action
     priority: -13
